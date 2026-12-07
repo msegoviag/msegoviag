@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Miguel Segovia I love Web hacking 💻🥷 and Powerlifting training 🏋🏻</h1>
-<h3 align="center">I am passionate about cybersecurity, pentesting and cross-platform development.</h3>
+<h3 align="center">I am passionate about cybersecurity, pentesting and development.</h3>
 
 - 🔭 I was a developer but now I am working as a **Professional Pentester** 😂.
 
