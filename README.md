@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Miguel Segovia I love Web hacking 💻🥷 and Powerlifting training 🏋🏻</h1>
 <h3 align="center">I am passionate about cybersecurity, pentesting and cross-platform development.</h3>
 
-- 🔭 I was a developer but now I am working as a **Professional pentester** 😂.
+- 🔭 I was a developer but now I am working as a **Professional Pentester** 😂.
 
 - 🥷In my spare time I dedicate my time to bug bounty and vulnerability research in open source software, I have reported vulnerabilities to **NASA, Google, Apache, OpenAI, Plone, OpenCMS among others**.
 
