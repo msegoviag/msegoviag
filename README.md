@@ -5,7 +5,7 @@
 
 - 🥷In my spare time I dedicate my time to bug bounty and vulnerability research in open source software, I have reported vulnerabilities to **NASA, Google, Apache, OpenAI, Plone, OpenCMS among others**.
 
-- 💬 Ask me about *Cibersecurity, Python, Java, Powerlifting...*
+- 💬 Ask me about *Cybersecurity, Python, Java, Powerlifting...*
 
 - 📫 How to reach me: *miguelsegovia21(at)gmail(dot)com*
 
